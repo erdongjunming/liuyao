@@ -1,0 +1,13 @@
+# 六爻算卦 - 依赖说明
+# LiuYao Divination - Requirements
+
+# 运行环境：Python >= 3.8（Tkinter 随 Python 安装）
+
+# GUI 框架 (Python 内置，无需安装)
+# tkinter
+
+# 说明
+# 1. Windows 系统：Python 安装包已包含 tkinter
+# 2. Linux 系统：sudo apt-get install python3-tk
+# 3. macOS 系统：brew install python-tk
+# 4. 单元测试使用 Python 标准库 unittest，无第三方运行依赖

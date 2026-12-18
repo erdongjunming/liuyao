@@ -1,0 +1,1005 @@
+[
+  {
+    "timestamp": "2026-05-19T16:48:49.420407",
+    "question": "",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "changing_lines": [
+        1
+      ],
+      "name": "晋",
+      "index": 5,
+      "binary": "000101"
+    },
+    "changed": {
+      "hexagram_list": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "name": "鼎",
+      "index": 21,
+      "binary": "010101"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T16:49:03.028863",
+    "question": "",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "changing_lines": [
+        4,
+        5
+      ],
+      "name": "同人",
+      "index": 39,
+      "binary": "100111"
+    },
+    "changed": {
+      "hexagram_list": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "name": "丰",
+      "index": 36,
+      "binary": "100100"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T16:49:36.690686",
+    "question": "考试能否通过",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "changing_lines": [
+        0
+      ],
+      "name": "中孚",
+      "index": 43,
+      "binary": "101011"
+    },
+    "changed": {
+      "hexagram_list": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "name": "渐",
+      "index": 11,
+      "binary": "001011"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T16:55:39.293256",
+    "question": "",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "changing_lines": [
+        0
+      ],
+      "name": "兑",
+      "index": 46,
+      "binary": "101110"
+    },
+    "changed": {
+      "hexagram_list": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "name": "咸",
+      "index": 14,
+      "binary": "001110"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T16:57:50.014640",
+    "question": "",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "changing_lines": [
+        0
+      ],
+      "name": "乾",
+      "index": 55,
+      "binary": "110111"
+    },
+    "changed": {
+      "hexagram_list": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "name": "姤",
+      "index": 23,
+      "binary": "010111"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T16:57:51.909253",
+    "question": "",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "changing_lines": [
+        1,
+        4
+      ],
+      "name": "小过",
+      "index": 12,
+      "binary": "001100"
+    },
+    "changed": {
+      "hexagram_list": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "name": "随",
+      "index": 30,
+      "binary": "011110"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T16:57:56.549991",
+    "question": "",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "changing_lines": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "name": "艮",
+      "index": 9,
+      "binary": "001001"
+    },
+    "changed": {
+      "hexagram_list": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "name": "姤",
+      "index": 23,
+      "binary": "010111"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T16:58:37.349331",
+    "question": "期末会不会挂科",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "changing_lines": [
+        1
+      ],
+      "name": "比",
+      "index": 2,
+      "binary": "000010"
+    },
+    "changed": {
+      "hexagram_list": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "name": "井",
+      "index": 18,
+      "binary": "010010"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T16:58:51.334465",
+    "question": "",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "changing_lines": [
+        2
+      ],
+      "name": "师",
+      "index": 59,
+      "binary": "111011"
+    },
+    "changed": {
+      "hexagram_list": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "name": "小畜",
+      "index": 51,
+      "binary": "110011"
+    }
+  },
+  {
+    "timestamp": "2026-05-19T16:58:55.929900",
+    "question": "",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "changing_lines": [
+        0,
+        4
+      ],
+      "name": "鼎",
+      "index": 21,
+      "binary": "010101"
+    },
+    "changed": {
+      "hexagram_list": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "name": "乾",
+      "index": 55,
+      "binary": "110111"
+    }
+  },
+  {
+    "timestamp": "2026-05-20T07:30:38.699592",
+    "question": "",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "changing_lines": [
+        3
+      ],
+      "name": "渐",
+      "index": 11,
+      "binary": "001011"
+    },
+    "changed": {
+      "hexagram_list": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "遁",
+      "index": 15,
+      "binary": "001111"
+    }
+  },
+  {
+    "timestamp": "2026-05-20T07:30:48.296747",
+    "question": "",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "changing_lines": [],
+      "name": "大有",
+      "index": 53,
+      "binary": "110101"
+    },
+    "changed": {
+      "hexagram_list": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "name": "大有",
+      "index": 53,
+      "binary": "110101"
+    }
+  },
+  {
+    "timestamp": "2026-05-20T07:30:58.673723",
+    "question": "",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "changing_lines": [
+        2
+      ],
+      "name": "巽",
+      "index": 19,
+      "binary": "010011"
+    },
+    "changed": {
+      "hexagram_list": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "name": "益",
+      "index": 27,
+      "binary": "011011"
+    }
+  },
+  {
+    "timestamp": "2026-05-20T09:50:03.954905",
+    "question": "功能测试",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "changing_lines": [
+        0
+      ],
+      "name": "蒙",
+      "index": 57,
+      "binary": "111001"
+    },
+    "changed": {
+      "hexagram_list": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "name": "颐",
+      "index": 25,
+      "binary": "011001"
+    }
+  },
+  {
+    "timestamp": "2026-05-20T09:50:03.961714",
+    "question": "功能测试",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "changing_lines": [
+        1
+      ],
+      "name": "蛊",
+      "index": 17,
+      "binary": "010001"
+    },
+    "changed": {
+      "hexagram_list": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "name": "剥",
+      "index": 1,
+      "binary": "000001"
+    }
+  },
+  {
+    "timestamp": "2026-05-20T09:50:03.967467",
+    "question": "功能测试",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "changing_lines": [
+        1
+      ],
+      "name": "小过",
+      "index": 12,
+      "binary": "001100"
+    },
+    "changed": {
+      "hexagram_list": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "name": "震",
+      "index": 28,
+      "binary": "011100"
+    }
+  },
+  {
+    "timestamp": "2026-05-20T20:35:08.553749",
+    "question": "",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "changing_lines": [
+        0,
+        3,
+        4
+      ],
+      "name": "屯",
+      "index": 26,
+      "binary": "011010"
+    },
+    "changed": {
+      "hexagram_list": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "name": "坎",
+      "index": 60,
+      "binary": "111100"
+    }
+  },
+  {
+    "timestamp": "2026-05-20T20:35:16.805273",
+    "question": "",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "changing_lines": [
+        0,
+        2,
+        3
+      ],
+      "name": "既济",
+      "index": 34,
+      "binary": "100010"
+    },
+    "changed": {
+      "hexagram_list": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "name": "咸",
+      "index": 14,
+      "binary": "001110"
+    }
+  },
+  {
+    "timestamp": "2026-05-20T20:35:20.290220",
+    "question": "",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "changing_lines": [
+        1,
+        2,
+        5
+      ],
+      "name": "比",
+      "index": 2,
+      "binary": "000010"
+    },
+    "changed": {
+      "hexagram_list": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "name": "益",
+      "index": 27,
+      "binary": "011011"
+    }
+  },
+  {
+    "timestamp": "2026-05-20T20:35:29.043223",
+    "question": "",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "changing_lines": [],
+      "name": "大壮",
+      "index": 52,
+      "binary": "110100"
+    },
+    "changed": {
+      "hexagram_list": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "name": "大壮",
+      "index": 52,
+      "binary": "110100"
+    }
+  },
+  {
+    "timestamp": "2026-08-24T11:16:10.341923",
+    "question": "",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "changing_lines": [
+        1
+      ],
+      "name": "未济",
+      "index": 21,
+      "binary": "010101"
+    },
+    "changed": {
+      "hexagram_list": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "name": "晋",
+      "index": 5,
+      "binary": "000101"
+    }
+  },
+  {
+    "timestamp": "2026-08-25T10:44:10.178901",
+    "question": "",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "changing_lines": [
+        2,
+        4
+      ],
+      "name": "晋",
+      "index": 5,
+      "binary": "000101"
+    },
+    "changed": {
+      "hexagram_list": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "遁",
+      "index": 15,
+      "binary": "001111"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T09:45:32.197078",
+    "question": "",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "changing_lines": [
+        1,
+        3,
+        4
+      ],
+      "name": "观",
+      "index": 3,
+      "binary": "000011"
+    },
+    "changed": {
+      "hexagram_list": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "name": "未济",
+      "index": 21,
+      "binary": "010101"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:20:53.935014",
+    "question": "",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "changing_lines": [
+        2,
+        3
+      ],
+      "name": "遁",
+      "index": 15,
+      "binary": "001111"
+    },
+    "changed": {
+      "hexagram_list": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "name": "观",
+      "index": 3,
+      "binary": "000011"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:22:07.365355",
+    "question": "",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "changing_lines": [
+        3,
+        4
+      ],
+      "name": "坎",
+      "index": 18,
+      "binary": "010010"
+    },
+    "changed": {
+      "hexagram_list": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "name": "解",
+      "index": 20,
+      "binary": "010100"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:22:26.210452",
+    "question": "",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "changing_lines": [
+        3
+      ],
+      "name": "井",
+      "index": 26,
+      "binary": "011010"
+    },
+    "changed": {
+      "hexagram_list": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "name": "大过",
+      "index": 30,
+      "binary": "011110"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:22:54.768311",
+    "question": "期末考试能过吗？",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "changing_lines": [
+        0,
+        4
+      ],
+      "name": "晋",
+      "index": 5,
+      "binary": "000101"
+    },
+    "changed": {
+      "hexagram_list": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "name": "无妄",
+      "index": 39,
+      "binary": "100111"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T16:12:39.229976",
+    "question": "",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "changing_lines": [
+        3,
+        4
+      ],
+      "name": "坎",
+      "index": 18,
+      "binary": "010010"
+    },
+    "changed": {
+      "hexagram_list": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "name": "解",
+      "index": 20,
+      "binary": "010100"
+    }
+  },
+  {
+    "timestamp": "2026-11-24T10:33:51.786977",
+    "question": "啥时候彩票中500万",
+    "note": "",
+    "original": {
+      "hexagram_list": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "changing_lines": [
+        0,
+        1,
+        2
+      ],
+      "name": "鼎",
+      "index": 29,
+      "binary": "011101"
+    },
+    "changed": {
+      "hexagram_list": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "name": "噬嗑",
+      "index": 37,
+      "binary": "100101"
+    }
+  }
+]

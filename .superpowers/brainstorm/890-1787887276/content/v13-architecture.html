@@ -1,0 +1,69 @@
+<h2>v1.3 日常实用版：范围与数据流</h2>
+<p class="subtitle">目标是让个人与熟人使用更顺手，同时保持现有六爻算法和 JSON 契约稳定。</p>
+
+<div class="section">
+  <div class="label">一次完整使用流程</div>
+  <div style="display:grid;grid-template-columns:repeat(5,minmax(130px,1fr));gap:12px;align-items:stretch;margin-top:12px">
+    <div class="mockup"><div class="mockup-header">1. 起卦</div><div class="mockup-body">自动硬币或手动 6/7/8/9<br>填写占问问题</div></div>
+    <div class="mockup"><div class="mockup-header">2. 查看</div><div class="mockup-body">本卦、动爻、变卦<br>卦辞与基础纳甲</div></div>
+    <div class="mockup"><div class="mockup-header">3. 记录</div><div class="mockup-body">自动保存<br>可补充备注与标签</div></div>
+    <div class="mockup"><div class="mockup-header">4. 查找</div><div class="mockup-body">按问题、卦名、日期筛选<br>快速恢复历史卦象</div></div>
+    <div class="mockup"><div class="mockup-header">5. 管理</div><div class="mockup-body">导出、备份、删除<br>所有操作可确认</div></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="label">模块边界</div>
+  <div class="split" style="margin-top:12px">
+    <div class="mockup">
+      <div class="mockup-header">Tkinter 界面</div>
+      <div class="mockup-body">
+        <strong>main.py</strong><br>
+        主窗口、起卦操作、结果展示<br><br>
+        <strong>history_window.py（新增）</strong><br>
+        历史筛选、备注、导出、删除交互
+      </div>
+    </div>
+    <div class="mockup">
+      <div class="mockup-header">领域与持久化</div>
+      <div class="mockup-body">
+        <strong>liuyao_core.py</strong><br>
+        保持起卦、索引、变卦、纳甲算法<br><br>
+        <strong>record_store.py（新增）</strong><br>
+        兼容读取、原子保存、查询、更新、导出、备份
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="pros-cons">
+  <div class="pros">
+    <h4>本轮会做</h4>
+    <ul>
+      <li>历史搜索、筛选和恢复</li>
+      <li>备注编辑、单条删除、导出与备份</li>
+      <li>主界面操作流与错误提示改进</li>
+      <li>持久化职责拆分及回归测试</li>
+    </ul>
+  </div>
+  <div class="cons">
+    <h4>本轮不做</h4>
+    <ul>
+      <li>日辰、月建、六神、旬空、旺衰</li>
+      <li>联网 AI、账号、云同步</li>
+      <li>Web 化或更换 GUI 框架</li>
+      <li>破坏现有 JSON 字段或六爻索引约定</li>
+    </ul>
+  </div>
+</div>
+
+<div class="options">
+  <div class="option" data-choice="approve-scope" onclick="toggleSelect(this)">
+    <div class="letter">✓</div>
+    <div class="content"><h3>范围正确</h3><p>按此范围继续设计界面。</p></div>
+  </div>
+  <div class="option" data-choice="revise-scope" onclick="toggleSelect(this)">
+    <div class="letter">↺</div>
+    <div class="content"><h3>需要调整</h3><p>请在终端说明想增加或删减的部分。</p></div>
+  </div>
+</div>

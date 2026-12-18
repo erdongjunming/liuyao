@@ -1,0 +1,5 @@
+{"type":"click","text":"✓\n    范围正确按此范围继续设计界面。","choice":"approve-scope","id":null,"timestamp":1787887363384}
+{"type":"click","text":"↺\n    需要调整请在终端说明想增加或删减的部分。","choice":"revise-scope","id":null,"timestamp":1787887366060}
+{"type":"click","text":"✓\n    范围正确按此范围继续设计界面。","choice":"approve-scope","id":null,"timestamp":1787887366858}
+{"type":"click","text":"✓界面流程正确继续设计数据兼容、异常处理和测试范围。","choice":"approve-ui","id":null,"timestamp":1787887511131}
+{"type":"click","text":"✓设计完整，可以写入规格按此范围形成正式设计文档。","choice":"approve-design","id":null,"timestamp":1787887723083}
